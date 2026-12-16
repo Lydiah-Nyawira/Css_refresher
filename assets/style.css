@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    color: black;
+    background-color: darkgoldenrod;
+    padding: 20px;
+    border-bottom: 4px solid green;
+    text-align: center;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}
+
+form {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 2px solid darkgoldenrod;
+    border-radius: 8px;
+}
+
+form > * {
+    display: block;
+    margin-bottom: 15px;
+}
+
+form > *:last-child {
+    margin-bottom: 0;
+}
+
+input:not([type="checkbox"]):not([type="radio"]) {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+fieldset {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+fieldset label {
+    margin-right: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 30px;
+    margin-bottom: 15px;
+}
