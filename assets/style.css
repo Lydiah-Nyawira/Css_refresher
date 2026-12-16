@@ -50,8 +50,8 @@ input:not([type="checkbox"]):not([type="radio"]) {
 }
 
 fieldset {
-    padding: 10px;
-    border: 1px solid gray;
+    padding: 0;
+    border: none;
     border-radius: 4px;
 }
 
